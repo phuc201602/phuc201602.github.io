@@ -1,0 +1,246 @@
+* {
+  box-sizing: border-box;
+}
+html,
+body {
+  height: 100%;
+}
+body {
+  margin: 0; 
+  background-image: url("img/db620c66-63b5-406b-8561-d3a3e68275a8.jpg");
+  background-position: center center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+#content {
+  position: relative;
+  min-height: 100vh; 
+  overflow: hidden;
+  isolation: isolate;
+}
+
+#content img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  pointer-events: none;
+}
+
+.shark,
+.turtle,
+.diver1,
+.diver2,
+.fish {
+  position: absolute;
+  left: 0;
+  animation-iteration-count: infinite;
+  animation-timing-function: linear;
+  animation-play-state: running;
+  will-change: transform;
+}
+
+.shark {
+  top: 10%;
+  animation-name: shark;
+  animation-duration: 15s;
+}
+.turtle {
+  top: 400px;
+  animation-name: turtle;
+  animation-duration: 30s;
+}
+.diver1 {
+  bottom: 60%;
+  animation-name: diver1;
+  animation-duration: 18s;
+}
+.diver2 {
+  bottom: 50%;
+  animation-name: diver2;
+  animation-duration: 24s;
+}
+.fish {
+  top: 60%;
+  animation-name: fish;
+  animation-duration: 18s;
+}
+
+.water,
+.water1,
+.water2 {
+  position: absolute;
+  animation-iteration-count: infinite;
+  animation-play-state: running;
+  will-change: transform, opacity;
+  z-index: 2;
+}
+
+.water {
+  left: 300px;
+  top: 500px;
+  width: 80px;
+  height: 136px;
+  animation-name: water;
+  animation-duration: 5s;
+}
+.water1 {
+  right: 20%;
+  top: 300px;
+  width: 90px;
+  height: 200px;
+  animation-name: water1;
+  animation-duration: 7s;
+}
+.water2 {
+  right: 20%;
+  top: 300px;
+  width: 90px;
+  height: 200px;
+  animation-name: water2;
+  animation-duration: 8s;
+}
+
+@keyframes shark {
+  0% {
+    transform: translateX(0) scaleX(1);
+  }
+  50% {
+    transform: translateX(calc(100vw - 250px)) scaleX(1);
+  }
+  50.1% {
+    transform: translateX(calc(100vw - 250px)) scaleX(-1);
+  }
+  100% {
+    transform: translateX(0) scaleX(-1);
+  }
+}
+@keyframes fish {
+  0% {
+    transform: translateX(0) scaleX(1);
+  }
+  45% {
+    transform: translateX(calc(100vw - 250px)) scaleX(1);
+  }
+  45.1% {
+    transform: translateX(calc(100vw - 250px)) scaleX(-1);
+  }
+  100% {
+    transform: translateX(0) scaleX(-1);
+  }
+}
+@keyframes diver1 {
+  0% {
+    transform: translateX(0) scaleX(1);
+  }
+  50% {
+    transform: translateX(calc(100vw - 300px)) scaleX(1);
+  }
+  50.1% {
+    transform: translateX(calc(100vw - 300px)) scaleX(-1);
+  }
+  100% {
+    transform: translateX(0) scaleX(-1);
+  }
+}
+@keyframes diver2 {
+  0% {
+    transform: translateX(0) scaleX(1);
+  }
+  50% {
+    transform: translateX(calc(100vw - 300px)) scaleX(1);
+  }
+  50.1% {
+    transform: translateX(calc(100vw - 300px)) scaleX(-1);
+  }
+  100% {
+    transform: translateX(0) scaleX(-1);
+  }
+}
+@keyframes turtle {
+  0% {
+        left: 0;
+        top: 500px;
+        transform: rotateY(0deg);
+    } 
+    50% {
+        left: 500px;
+        top: 400px;
+        transform: rotateY(0deg);
+    } 
+    55% {
+        transform: rotateY(180deg);
+        left: 500px;
+        top: 400px;
+    } 
+    
+    70% {
+        left:400px ;
+        top: 4oopx;
+        transform: rotateY(180deg);
+    }
+    85% {
+        transform: rotateY(180deg);
+        left: 200px;
+        top: 400px;
+    } 
+    100% {
+        left: 0;
+        top: 500px;
+        transform: rotateY(180deg);
+    }  
+}
+
+@keyframes water {
+  0% {
+    transform: translateY(0);
+    opacity: 0;
+  }
+  10% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(-800px);
+    opacity: 0;
+  }
+}
+@keyframes water1 {
+  0% {
+    transform: translateY(0);
+    opacity: 0;
+  }
+  10% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(-600px);
+    opacity: 0;
+  }
+}
+@keyframes water2 {
+  0% {
+    transform: translateY(0);
+    opacity: 0;
+  }
+  10% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(-1000px);
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .shark,
+  .turtle,
+  .diver1,
+  .diver2,
+  .fish,
+  .water,
+  .water1,
+  .water2 {
+    animation: none !important;
+  }
+}

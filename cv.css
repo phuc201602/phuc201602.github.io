@@ -1,0 +1,76 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f2f2f2;
+    color: #333;
+}
+
+.cv-wrapper {
+    width: 900px;
+    margin: 30px auto;
+    display: flex;
+    background: white;
+    border-radius: 40px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,1,1,0.5);
+}
+
+/* box trai */
+.left {
+    width: 32%;
+    background: #000000;
+    color: #fff;
+    padding: 25px;
+}
+.left img {
+    width: 100%;
+    border-radius: 180px;
+    margin-bottom: 20px;
+}
+.left h1 {
+    font-size: 24px;
+    margin: 10px 0 0;
+    line-height: 1.2;
+}
+.left .job-title {
+    font-size: 16px;
+    margin-bottom: 20px;
+    opacity: 0.9;
+}
+
+.left .section-title {
+    margin-top: 30px;
+    font-size: 18px;
+    border-bottom: 1px solid rgba(255,255,255,0.3);
+    padding-bottom: 5px;
+}
+.left p, .left li {
+    font-size: 14px;
+    line-height: 1.5;
+}
+.left ul {
+    padding-left: 20px;
+}
+
+/* box phai */
+.right {
+    width: 68%;
+    padding: 30px;
+}
+.right .section-title {
+    font-size: 20px;
+    color: #E49B0F;
+    font-weight: bold;
+    margin-top: 25px;
+    margin-bottom: 10px;
+}
+.job-item {
+    margin-bottom: 20px;
+    line-height: 1.5;
+}
+.job-item span {
+    float: right;
+    color: #666;
+    font-size: 14px;
+}
+
