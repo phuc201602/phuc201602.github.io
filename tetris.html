@@ -1,0 +1,123 @@
+<!-- (NOTE) There is no effects or audio in this version -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tetris</title>
+    <style>
+        :root {
+            --bg-dark: #1a1b1c;
+        }
+        
+        body {
+            margin: 0;
+            padding: 20px;
+            min-height: 100vh;
+            box-sizing: border-box;
+            background: var(--bg-dark);
+            color: #E1E1E1;
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .game-container {
+            display: flex;
+            gap: 20px;
+            align-items: flex-start;
+        }
+
+        .side-container {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .preview-container, .hold-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .preview-label, .hold-label {
+            margin-bottom: 10px;
+            font-size: 18px;
+        }
+
+        canvas {
+            box-sizing: border-box;
+            border: none;
+            border-radius: 0;
+            box-shadow: none;
+            flex: none;
+        }
+
+        #tetris {
+            width: 300px;
+            height: 520px;
+        }
+
+        #preview, #hold {
+            width: 100px;
+            height: 100px;
+
+            background: #000;
+        }
+
+        #stats {
+            display: flex;
+            gap: 20px;
+            font-size: 24px;
+            margin: 20px 0;
+        }
+
+        #controls {
+            background: black;
+            padding: 1.5rem;
+            border-radius: 0;
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        .control-item {
+            margin: 8px 0;
+        }
+    </style>
+</head>
+<body>
+    <div id="stats">
+        <div id="score">Score: 0</div>
+        <div id="level">Level: 1</div>
+    </div>
+
+    <div class="game-container">
+        <div class="hold-container">
+            <div class="hold-label">Hold:</div>
+            <canvas id="hold" width="100" height="100"></canvas>
+        </div>
+
+        <canvas id="tetris" width="300" height="520"></canvas>
+        
+        <div class="side-container">
+            <div class="preview-container">
+                <div class="preview-label">Next:</div>
+                <canvas id="preview" width="100" height="100"></canvas>
+            </div>
+        </div>
+    </div>
+
+    <div id="controls">
+        Dieu khien:<br>
+        ← → : Di chuyen<br>
+        ↑ / X : Xoay block (chieu kim dong ho)<br>
+        Z : Xoay block (nguoc chieu kim dong ho)<br>
+        ↓ : Drop<br>
+        Space : Hard Drop<br>
+        C : Giu block
+    </div>
+    <script src="game.js"></script>
+
+</body>
+</html>
